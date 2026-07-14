@@ -1,10 +1,10 @@
 # Perpustakaan UNISKA — Setup Guide
 
 ## Prerequisites
-- PHP 8.2+ (kamu punya 8.5.6 via Scoop — OK)
+- PHP 8.2+ 
 - Composer 2.x
 - Node.js LTS + npm
-- MySQL (via Laragon, pastikan sudah running)
+- MySQL 
 - Laravel Installer 5.x
 
 ---
